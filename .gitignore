@@ -1,0 +1,5 @@
+node_modules/
+tts/
+frames/
+test/
+*.wav
