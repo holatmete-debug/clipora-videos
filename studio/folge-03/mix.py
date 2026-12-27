@@ -17,7 +17,7 @@ for t in (.05,.25,1.35,1.45,1.55,1.65,S[1]+.05,S[2]+.1,S[2]+.95,S[3]+.15,w(3,4),
 def buzz(t,g=.16):q=tt(.4);add(fx,t,np.tanh(4*np.sin(6.283*110*q))*np.minimum(1,q*60)*np.exp(-q*4),g)
 buzz(w(1,3));buzz(w(4,3),.1)
 for k in range(9):q=tt(.12);add(fx,w(7,2)+.35+k*.11,np.sin(6.283*(150+20*(k%3))*q)*np.exp(-q*30),.4)
-for k in range(3):pop(w(8,3+k),.3);q=tt(.3);add(fx,w(8,3+k),np.sin(6.283*(60+15*k)*q)*np.exp(-q*10),.5)
+for k in range(3):pop(w(8,5+k),.3);q=tt(.3);add(fx,w(8,5+k),np.sin(6.283*(60+15*k)*q)*np.exp(-q*10),.5)
 for k,f in enumerate((523,659,784,1047)):add(fx,S[10]+.05+k*.11,tone(f,.9,4),.13)
 c=w(11,4);add(fx,c,noise(.35,300,2500)*np.exp(-tt(.35)*9),.5);add(fx,c,tone(70,.5,7),.5)
 for k,f in enumerate((330,262)):add(fx,L[11]['end']+.08+k*.17,tone(f,.35,7),.17)

@@ -7,7 +7,7 @@ def V(n):return PiperVoice.load(f'tts/vits-piper-de_DE-{n}/de_DE-{n}.onnx')
 VO={'M':(V('thorsten-high'),1.13,.85),'L':(V('kerstin-low'),1.10,.98)}  # Stimme, Tonhoehe, Tempo
 L=[("M","In dieser Stadt sieht jeder deine Gedanken."),("M","Ein falsches Kompliment? Zack, erwischt!"),("M","Diebe haben hier keine Chance."),
 ("M","Und Lehrer denken auch nur an Pizza."),("M","Ich bin Milo. Und ich habe ein Problem."),("M","Ich bin nämlich in Lia verliebt."),
-("M","Also denke ich ganz schnell an etwas anderes."),("M","An Käse. Nur noch an Käse!"),("M","Da kommt Lia. Käse! Käse! Käse!"),
+("M","Also denke ich ganz schnell an etwas anderes."),("M","An Käse. Nur noch an Käse!"),("M","Da kommt Lia. Ich denke: Käse! Käse! Käse!"),
 ("M","Sie schaut nach oben. Und überlegt."),("M","Dann sehe ich ihren Gedanken:"),("L","Ach! Daher kommt der Geruch!"),
 ("M","Seitdem denke ich nur noch an eins: Zahnpasta.")]
 GAP={10:.25,11:.5}
