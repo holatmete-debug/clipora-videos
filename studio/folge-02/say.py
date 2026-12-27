@@ -8,7 +8,7 @@ VO={'M':(V('thorsten-high'),1.13,.80),'L':(V('kerstin-low'),1.10,.98)}  # Stimme
 L=[("M","In dieser Stadt wächst du mit jeder Lüge."),("M","Hausaufgaben? Hat mein Hund gefressen. Zack, größer!"),("M","Und der Bürgermeister? Der ist ein Riese."),
 ("M","Ich bin Milo. Ich lüge nie. Darum bin ich der Kleinste."),("M","Doch heute fragt mich Lia:"),("L","Findest du meine neue Frisur schön?"),
 ("M","Auf ihrem Kopf sitzt ein Huhn."),("M","Ich schwitze. Und sage: Ja! Wunderschön!"),("M","Ich wachse. Und wachse. Und wachse!"),("M","Bis ich mir den Kopf am Mond stoße."),
-("M","Aber warum steht Lia neben mir? Genauso riesig?"),("M","Weil sie vorhin zu mir gesagt hat:"),("L","Milo, du riechst super!")]
+("M","Aber warum steht Lia neben mir? Genauso riesig?"),("M","Weil sie vorhin zu mir gesagt hat:"),("L","Milo, du duftest super!")]
 GAP={5:.2,6:.3,9:.3,12:.9}
 def syn(v,s):
     m,p,l=VO[v];ch=list(m.synthesize(s,SynthesisConfig(length_scale=l*p)));sr=ch[0].sample_rate
