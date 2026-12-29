@@ -16,3 +16,4 @@ KI-Story-Videos im Klötzchen-Stil mit Milo und Lia. Fertige Videos: `videos/`, 
 | 1 | Jedes Wort kostet 10 Euro | Lias drei Wörter: Du hast Mundgeruch |
 | 2 | Du wächst mit jeder Lüge | Auch Lia ist riesig: "Milo, du duftest super" |
 | 3 | Jeder sieht deine Gedanken | Milo denkt an Käse, Lia: "Daher kommt der Geruch!" |
+| 4 | Wer lacht, fliegt davon | Auf dem Mond wartet der Lehrer mit dem Mathetest |
