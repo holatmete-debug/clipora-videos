@@ -17,3 +17,4 @@ KI-Story-Videos im Klötzchen-Stil mit Milo und Lia. Fertige Videos: `videos/`, 
 | 2 | Du wächst mit jeder Lüge | Auch Lia ist riesig: "Milo, du duftest super" |
 | 3 | Jeder sieht deine Gedanken | Milo denkt an Käse, Lia: "Daher kommt der Geruch!" |
 | 4 | Wer lacht, fliegt davon | Auf dem Mond wartet der Lehrer mit dem Mathetest |
+| 5 | Zweiter Stil: dunkel, Strichmännchen (2D, rendert in 1 Minute, zusätzlich `npm i @fontsource/inter`), Erzähler = Stimme 6 | Du bist nicht faul, du bist müde |
